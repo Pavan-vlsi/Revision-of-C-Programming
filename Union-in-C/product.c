@@ -5,7 +5,7 @@ union prod
     char category;
     float price;
 };
-void main()
+int main()
 {
     union prod p;
     printf("enter the product id:");
@@ -20,4 +20,5 @@ void main()
     scanf("%f",&p.price);
     printf("Product Price:%.2f",p.price);
     printf("\nSize of union: %zu bytes\n", sizeof(union prod));
+    return 0
 }
